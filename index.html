@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Productos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CRUD de Productos</h1>
+        <p>Sistema de Gestión de Inventario</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Productos</h3>
+                <h2 id="totalProducts">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Último Producto</h3>
+                <p id="lastProduct">Ninguno</p>
+            </div>
+
+        </section>
+
+        <!-- Buscador -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="searchProduct"
+                placeholder="Buscar producto..."
+            >
+
+        </section>
+
+        <!-- Formulario -->
+        <section class="form-section">
+
+            <input type="hidden" id="productId">
+
+            <div>
+
+                <label>Nombre</label>
+
+                <input
+                    type="text"
+                    id="productName"
+                    placeholder="Nombre del producto"
+                >
+
+            </div>
+
+            <div>
+
+                <label>Categoría</label>
+
+                <input
+                    type="text"
+                    id="productCategory"
+                    placeholder="Categoría"
+                >
+
+            </div>
+
+            <div>
+
+                <label>Precio</label>
+
+                <input
+                    type="number"
+                    id="productPrice"
+                    placeholder="Precio"
+                >
+
+            </div>
+
+            <div>
+
+                <label>Stock</label>
+
+                <input
+                    type="number"
+                    id="productStock"
+                    placeholder="Cantidad"
+                >
+
+            </div>
+
+            <button id="saveBtn">
+                Guardar Producto
+            </button>
+
+        </section>
+
+        <!-- Tabla -->
+        <section class="table-section">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="productTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            CRUD Productos - Git Flow - 2026
+        </p>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
